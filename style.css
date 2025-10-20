@@ -1,0 +1,178 @@
+/* ======== Reset Básico ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*== Corpo == */
+body {
+  
+    background-image: url(); 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    justify-self: auto;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+                                                                          /* == Cabeçalho == */
+header {
+    background-color: #0d1b2a;             /* azul escuro */
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #d4af37;                     /*  Cor Dourado */
+}
+
+                                                /* == Menu == */
+nav {
+    background-color: #1b263b;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #fff;
+    padding: 14px 20px;
+    display: block;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #d4af37;
+    color: #0d1b2a;
+}
+
+                                                                       /* == Seções == */
+section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+section h2 {
+    color: #0d1b2a;
+    border-left: 5px solid #d4af37;
+    padding-left: 10px;
+    margin-bottom: 15px;
+}
+
+                                                                          /* == Listas === */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+}
+
+ul li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #d4af37;
+}
+
+                                                                        /* == Botão CTA == */
+.cta {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #d4af37;
+    color: #0d1b2a;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cta:hover {
+    background-color: #b68c1a;
+}
+
+                                                                        /* == Portfólio de Diplomas == */
+.portfolio {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.diploma {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.diploma img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.diploma p {
+    margin-top: 10px;
+    font-style: italic;
+    color: #555;
+}
+
+                                                                /* ========= Formação Acadêmica ========= */
+.formacao {
+    background-color: #fff;
+    border-left: 4px solid #d4af37;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+                                                                /* ========= Rodapé ========== */
+footer {
+    background-image: url();
+   justify-content: center;
+    background-color: #0d1b2a;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+                                             /* ======== Formulário de Contato ======== */   
+.formulario{
+    background-color: #fff;
+    border-left: 4px solid #d4af37;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width: 100% ;                       
+    max-width: 600px;
+    margin: auto;
+    margin-bottom: 20px;
+  transform: scale(1.1);               /*======== aumenta tudo em 130%============= */
+  transform-origin: top left;
+}
+
+.contastos{
+    background-color: #fff;
+    border-left: 4px solid #d4af37;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+footer p {
+    margin: 5px 0;
+}
